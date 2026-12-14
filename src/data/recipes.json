@@ -1,0 +1,271 @@
+{
+  "recipes": [
+    {
+      "slug": "classic-garlic-butter-shrimp",
+      "title": "Classic Garlic Butter Shrimp",
+      "category": "Seafood",
+      "difficulty": "Easy",
+      "time": "15 min",
+      "servings": 4,
+      "rating": 4.8,
+      "description": "Plump shrimp seared in a rich garlic butter sauce with fresh parsley.",
+      "ingredients": [
+        "1 lb shrimp, peeled and deveined",
+        "3 tbsp unsalted butter",
+        "6 cloves garlic, minced",
+        "2 tbsp fresh parsley, chopped",
+        "1/2 tsp red pepper flakes",
+        "Salt and black pepper to taste",
+        "Squeeze of lemon"
+      ],
+      "steps": [
+        "Pat the shrimp dry with paper towels and season with salt and pepper.",
+        "Melt butter in a large skillet over medium heat until it foams.",
+        "Add garlic and red pepper flakes, cooking 30 seconds until fragrant.",
+        "Add shrimp in a single layer and cook 1-2 minutes per side until pink.",
+        "Stir in parsley and lemon juice. Serve immediately over pasta or rice."
+      ]
+    },
+    {
+      "slug": "fluffy-scrambled-eggs",
+      "title": "Fluffy Scrambled Eggs",
+      "category": "Breakfast",
+      "difficulty": "Easy",
+      "time": "10 min",
+      "servings": 2,
+      "rating": 4.6,
+      "description": "Creamy, soft scrambled eggs made with a low-and-slow technique.",
+      "ingredients": [
+        "6 large eggs",
+        "2 tbsp unsalted butter",
+        "1 tbsp heavy cream",
+        "Salt to taste",
+        "Fresh chives for garnish"
+      ],
+      "steps": [
+        "Whisk eggs with a pinch of salt and the cream in a bowl.",
+        "Melt butter in a non-stick pan over low heat.",
+        "Pour in the eggs and stir constantly with a silicone spatula.",
+        "Cook slowly, pushing the eggs from the edges to the center.",
+        "Remove from heat just before they look done; let them finish off the pan.",
+        "Garnish with chives and serve warm."
+      ]
+    },
+    {
+      "slug": "one-pan-garlic-cheddar-pasta",
+      "title": "One-Pan Garlic Cheddar Pasta",
+      "category": "Pasta",
+      "difficulty": "Easy",
+      "time": "25 min",
+      "servings": 4,
+      "rating": 4.7,
+      "description": "A comforting one-pot pasta in a garlicky cheddar sauce.",
+      "ingredients": [
+        "1 lb spaghetti or penne",
+        "3 cups water",
+        "6 cloves garlic, sliced",
+        "2 tbsp olive oil",
+        "2 cups shredded sharp cheddar",
+        "Salt and black pepper to taste",
+        "Red pepper flakes (optional)"
+      ],
+      "steps": [
+        "Add pasta, water, olive oil, and salt to a large pot.",
+        "Bring to a boil and cook until the water has almost evaporated.",
+        "Lower heat and stir in garlic for 1 minute.",
+        "Add cheddar cheese and toss until melted into a creamy sauce.",
+        "Season with black pepper and red pepper flakes. Serve hot."
+      ]
+    },
+    {
+      "slug": "veggie-stir-fry",
+      "title": "Crispy Veggie Stir-Fry",
+      "category": "Vegetarian",
+      "difficulty": "Easy",
+      "time": "20 min",
+      "servings": 3,
+      "rating": 4.5,
+      "description": "Quick stir-fried vegetables tossed in a savory ginger-garlic sauce.",
+      "ingredients": [
+        "1 tbsp vegetable oil",
+        "2 cloves garlic, minced",
+        "1 tsp fresh ginger, grated",
+        "1 red bell pepper, sliced",
+        "1 cup broccoli florets",
+        "1/2 cup snow peas",
+        "3 tbsp soy sauce",
+        "1 tsp sesame oil"
+      ],
+      "steps": [
+        "Heat oil in a wok or large pan over high heat.",
+        "Add garlic and ginger, stir for 30 seconds.",
+        "Add bell pepper and broccoli; stir-fry 2 minutes.",
+        "Add snow peas and cook another minute until crisp-tender.",
+        "Pour in soy sauce and sesame oil, toss to coat.",
+        "Serve over steamed rice."
+      ]
+    },
+    {
+      "slug": "creamy-lemon-chicken",
+      "title": "Creamy Lemon Chicken",
+      "category": "Chicken",
+      "difficulty": "Medium",
+      "time": "35 min",
+      "servings": 4,
+      "rating": 4.9,
+      "description": "Tender chicken in a bright, creamy lemon sauce with herbs.",
+      "ingredients": [
+        "2 lbs boneless chicken breasts, sliced",
+        "1 tbsp olive oil",
+        "3 cloves garlic, minced",
+        "1 cup heavy cream",
+        "1/2 cup chicken broth",
+        "Zest and juice of 1 lemon",
+        "Fresh thyme and parsley"
+      ],
+      "steps": [
+        "Season sliced chicken with salt and pepper.",
+        "Sear in olive oil until golden, about 3 minutes per side. Remove.",
+        "Add garlic to the pan and cook 30 seconds.",
+        "Pour in broth and cream; simmer and reduce slightly.",
+        "Stir in lemon zest, juice, and herbs.",
+        "Return chicken to sauce and simmer 5 minutes until cooked through."
+      ]
+    },
+    {
+      "slug": "smoky-black-bean-tacos",
+      "title": "Smoky Black Bean Tacos",
+      "category": "Mexican",
+      "difficulty": "Easy",
+      "time": "20 min",
+      "servings": 4,
+      "rating": 4.6,
+      "description": "Spiced black beans on warm tortillas with fresh toppings.",
+      "ingredients": [
+        "2 cans (15 oz) black beans, drained",
+        "1 tsp ground cumin",
+        "1/2 tsp smoked paprika",
+        "8 small corn or flour tortillas",
+        "Fresh salsa",
+        "Shredded lettuce",
+        "Sliced avocado",
+        "Cotija cheese and lime"
+      ],
+      "steps": [
+        "Warm beans in a pan with cumin and smoked paprika for 5 minutes.",
+        "Mash beans slightly, leaving some whole.",
+        "Char tortillas briefly over high heat until pliable.",
+        "Spoon bean filling down the center of each tortilla.",
+        "Top with lettuce, salsa, avocado, and cheese.",
+        "Squeeze with lime and serve."
+      ]
+    },
+    {
+      "slug": "honey-glazed-salmon",
+      "title": "Honey Glazed Salmon",
+      "category": "Seafood",
+      "difficulty": "Medium",
+      "time": "25 min",
+      "servings": 4,
+      "rating": 4.8,
+      "description": "Baked salmon with a sticky sweet-savory honey-ginger glaze.",
+      "ingredients": [
+        "4 salmon fillets",
+        "3 tbsp honey",
+        "2 tbsp soy sauce",
+        "1 tsp fresh ginger, grated",
+        "1 clove garlic, minced",
+        "Salt and black pepper to taste"
+      ],
+      "steps": [
+        "Preheat oven to 400°F (200°C).",
+        "Season salmon with salt and pepper.",
+        "Whisk honey, soy sauce, ginger, and garlic together.",
+        "Place salmon on a lined sheet pan and brush generously with glaze.",
+        "Bake 12-15 minutes until flaky and caramelized on top.",
+        "Rest 2 minutes before serving."
+      ]
+    },
+    {
+      "slug": "mushroom-spinach-quiche",
+      "title": "Mushroom & Spinach Quiche",
+      "category": "Breakfast",
+      "difficulty": "Medium",
+      "time": "50 min",
+      "servings": 6,
+      "rating": 4.7,
+      "description": "A savory baked custard with earthy mushrooms and spinach.",
+      "ingredients": [
+        "1 pie crust (9-inch)",
+        "8 eggs",
+        "1 cup heavy cream",
+        "1/2 cup milk",
+        "10 oz mushrooms, sliced",
+        "4 cups fresh spinach",
+        "1/2 cup grated Gruyere"
+      ],
+      "steps": [
+        "Preheat oven to 375°F (190°C). Blind-bake the pie crust 15 minutes.",
+        "Sauté mushrooms until golden; wilt spinach and squeeze out water.",
+        "Whisk eggs, cream, milk, and cheese with salt and pepper.",
+        "Spread mushroom-spinach mixture over the baked crust.",
+        "Pour custard over the top evenly.",
+        "Bake 30-35 minutes until set and golden. Cool before slicing."
+      ]
+    },
+    {
+      "slug": "roasted-chickpea-salad",
+      "title": "Roasted Chickpea Salad",
+      "category": "Vegetarian",
+      "difficulty": "Easy",
+      "time": "30 min",
+      "servings": 4,
+      "rating": 4.4,
+      "description": "Crispy roasted chickpeas with cucumber, tomato, and lemon dressing.",
+      "ingredients": [
+        "2 cans (15 oz) chickpeas, drained and patted dry",
+        "2 tbsp olive oil",
+        "1 tsp cumin",
+        "1/2 cup diced cucumber",
+        "1/2 cup diced cherry tomato",
+        "1/4 red onion, finely diced",
+        "Lemon juice and salt to taste"
+      ],
+      "steps": [
+        "Preheat oven to 400°F (200°C).",
+        "Toss chickpeas with oil and cumin; spread on a sheet pan.",
+        "Roast 25-30 minutes until crisp, shaking once halfway.",
+        "Combine cucumber, tomato, and red onion in a bowl.",
+        "Add cooled chickpeas and drizzle with olive oil and lemon juice.",
+        "Season with salt and serve."
+      ]
+    },
+    {
+      "slug": "spicy-garlic-beef-bowl",
+      "title": "Spicy Garlic Beef Bowl",
+      "category": "Beef",
+      "difficulty": "Medium",
+      "time": "30 min",
+      "servings": 4,
+      "rating": 4.7,
+      "description": "Sliced beef stir-fried with spicy garlic sauce over rice.",
+      "ingredients": [
+        "1 lb flank steak, thinly sliced",
+        "3 tbsp vegetable oil",
+        "5 cloves garlic, minced",
+        "2 tbsp soy sauce",
+        "1 tsp sriracha",
+        "1/4 cup sesame seeds",
+        "Green onions for garnish"
+      ],
+      "steps": [
+        "Slice beef against the grain and pat dry.",
+        "Heat oil in a wok over high heat until smoking.",
+        "Sear beef in batches, 1-2 minutes per side. Remove.",
+        "Add garlic to the pan for 30 seconds.",
+        "Stir in soy sauce and sriracha; return beef and toss to coat.",
+        "Top with sesame seeds and green onions over steamed rice."
+      ]
+    }
+  ]
+}

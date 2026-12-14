@@ -1,0 +1,26 @@
+---
+interface Props {
+  slug: string;
+  title: string;
+  category: string;
+  time: string;
+  servings: number;
+  rating: number;
+  description: string;
+}
+const { slug, title, category, time, servings, rating, description } = Astro.props;
+---
+
+<a href={`/recipe/${slug}/`}
+   class="group block rounded-2xl border border-gray-100 bg-white p-5 shadow-sm transition hover:shadow-md hover:border-gray-200">
+  <div class="flex items-center justify-between mb-3">
+    <span class="text-xs font-medium uppercase tracking-wide text-gray-400">{category}</span>
+    <span class="text-xs text-gray-500">⭐ {rating.toFixed(1)}</span>
+  </div>
+  <h3 class="text-lg font-semibold text-gray-900 group-hover:text-gray-700 transition-colors">{title}</h3>
+  <p class="mt-2 text-sm text-gray-500 leading-relaxed line-clamp-2">{description}</p>
+  <div class="mt-4 flex items-center gap-4 text-xs text-gray-400">
+    <span>⏱ {time}</span>
+    <span>🍽 Serves {servings}</span>
+  </div>
+</a>

@@ -1,0 +1,19 @@
+---
+interface Props {
+  categories: string[];
+}
+const { categories } = Astro.props;
+---
+
+<div class="mt-4 flex flex-wrap justify-center gap-2" id="filter-chips">
+  <button data-filter="All"
+    class="rounded-full px-4 py-1.5 text-sm bg-gray-900 text-white transition">
+    All
+  </button>
+  {categories.map((cat) => (
+    <button data-filter={cat}
+      class="rounded-full px-4 py-1.5 text-sm bg-white text-gray-600 border border-gray-200 hover:bg-gray-50 transition">
+      {cat}
+    </button>
+  ))}
+</div>

@@ -1,0 +1,112 @@
+---
+import Base from '../layouts/Base.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import SearchBar from '../components/SearchBar.astro';
+import FilterChips from '../components/FilterChips.astro';
+import recipesData from '../data/recipes.json';
+
+const { recipes } = recipesData;
+
+// Unique categories for the filter chips (preserves order, dedupes).
+const categories = [...new Set(recipes.map((r) => r.category))];
+
+// Serialize a lightweight subset of each recipe for client-side search.
+const searchIndex = recipes.map((r) => ({
+  slug: r.slug,
+  title: r.title,
+  category: r.category,
+  ingredients: r.ingredients,
+}));
+---
+
+<Base title="Clean Plates — Ad-Free Recipe Search">
+  <section class="mx-auto max-w-5xl px-6 pt-14 pb-8 text-center">
+    <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-gray-900">
+      Find your next favorite recipe
+    </h1>
+    <p class="mt-3 text-gray-500 max-w-md mx-auto">
+      A clean, fast way to search {recipes.length} recipes — no ads, just food.
+    </p>
+    <div class="mt-8">
+      <SearchBar />
+    </div>
+    <FilterChips categories={categories} />
+  </section>
+
+  <section class="mx-auto max-w-5xl px-6 pb-20">
+    <div id="recipe-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      {recipes.map((r) => (
+        <RecipeCard
+          slug={r.slug}
+          title={r.title}
+          category={r.category}
+          time={r.time}
+          servings={r.servings}
+          rating={r.rating}
+          description={r.description}
+        />
+      ))}
+    </div>
+    <p id="no-results" class="hidden text-center py-16 text-gray-400">
+      No recipes match your search.
+    </p>
+  </section>
+
+  <script>
+    // Lightweight client-side search over the serialized index.
+    const INDEX = {searchIndex} as Array<{
+      slug: string; title: string; category: string; ingredients: string[];
+    }>;
+
+    const grid = document.getElementById('recipe-grid')!;
+    const noResults = document.getElementById('no-results')!;
+    const input = document.getElementById('search-input') as HTMLInputElement;
+    const chips = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+
+    let activeCategory = 'All';
+
+    function matches(item, query: string) {
+      if (!query) return true;
+      const q = query.toLowerCase();
+      return (
+        item.title.toLowerCase().includes(q) ||
+        item.category.toLowerCase().includes(q) ||
+        item.ingredients.some((i) => i.toLowerCase().includes(q))
+      );
+    }
+
+    function render() {
+      const query = input.value.trim();
+      let visible = 0;
+      // Toggle visibility of each card in DOM order.
+      grid.querySelectorAll('a').forEach((card, i) => {
+        const item = INDEX[i];
+        const okCat = activeCategory === 'All' || item.category === activeCategory;
+        const okQuery = matches(item, query);
+        const show = okCat && okQuery;
+        (card as HTMLElement).style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      noResults.classList.toggle('hidden', visible !== 0);
+    }
+
+    input.addEventListener('input', render);
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        activeCategory = chip.dataset.filter || 'All';
+        // Update chip styling.
+        chips.forEach((c) => {
+          const active = c === chip;
+          c.className = active
+            ? 'rounded-full px-4 py-1.5 text-sm bg-gray-900 text-white transition'
+            : 'rounded-full px-4 py-1.5 text-sm bg-white text-gray-600 border border-gray-200 hover:bg-gray-50 transition';
+        });
+        render();
+      });
+    });
+
+    // Initial render (handles no-JS default state fine too).
+    render();
+  </script>
+</Base>
